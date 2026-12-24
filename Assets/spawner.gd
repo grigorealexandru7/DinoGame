@@ -12,7 +12,6 @@ func _ready() -> void:
 func _on_spawn_timer_timeout() -> void:
 	var obstacle = obstacles.pick_random()
 	var obstacle_instance = obstacle.instantiate()
-	
 	container.add_child(obstacle_instance)
 	timer.start(randf_range(1.5, 3))
 	
