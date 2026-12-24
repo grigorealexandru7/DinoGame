@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://05nu5jn1c7qm"
-path="res://.godot/imported/pterodactyl-11.png-6e7e197e59d8acf74cd2779dd9e1ae0b.ctex"
+uid="uid://cddiqyfkrjtw8"
+path="res://.godot/imported/grass-2.png-647e99c1bafd91dc856f2cc5484514fb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://pterodactyl-11.png"
-dest_files=["res://.godot/imported/pterodactyl-11.png-6e7e197e59d8acf74cd2779dd9e1ae0b.ctex"]
+source_file="res://Resources/grass-2.png"
+dest_files=["res://.godot/imported/grass-2.png-647e99c1bafd91dc856f2cc5484514fb.ctex"]
 
 [params]
 

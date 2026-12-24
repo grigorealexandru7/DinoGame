@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b76fk5t7iqnhy"]
 
 [ext_resource type="Script" uid="uid://bcl45a35001tu" path="res://obstacle_rock.gd" id="1_crnqq"]
-[ext_resource type="Texture2D" uid="uid://05nu5jn1c7qm" path="res://pterodactyl-11.png" id="2_crnqq"]
+[ext_resource type="Texture2D" uid="uid://05nu5jn1c7qm" path="res://Resources/pterodactyl-11.png" id="2_crnqq"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_xadyu"]
 radius = 27.0
@@ -57,6 +57,6 @@ shape = SubResource("CapsuleShape2D_xadyu")
 position = Vector2(13, -5)
 sprite_frames = SubResource("SpriteFrames_dxr5g")
 autoplay = "default"
-frame_progress = 0.07697787
+frame_progress = 0.9453958
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

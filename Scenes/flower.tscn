@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cixrmnkpn2koa"]
 
 [ext_resource type="Script" uid="uid://bcl45a35001tu" path="res://obstacle_rock.gd" id="1_nageh"]
-[ext_resource type="Texture2D" uid="uid://ng4okrvdlp8" path="res://plant-11.png" id="1_p547k"]
+[ext_resource type="Texture2D" uid="uid://ng4okrvdlp8" path="res://Resources/plant-11.png" id="1_p547k"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nageh"]
 atlas = ExtResource("1_p547k")
@@ -101,7 +101,7 @@ velocity_x = -300.0
 scale = Vector2(1.525, 1.525)
 sprite_frames = SubResource("SpriteFrames_xadyu")
 autoplay = "default"
-frame_progress = 0.42736468
+frame_progress = 0.24171531
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=746843355]
 position = Vector2(26.000006, 12.000001)
