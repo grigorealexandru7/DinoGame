@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://b76fk5t7iqnhy"]
+
+[ext_resource type="Script" uid="uid://bcl45a35001tu" path="res://obstacle_rock.gd" id="1_crnqq"]
+[ext_resource type="Texture2D" uid="uid://05nu5jn1c7qm" path="res://pterodactyl-11.png" id="2_crnqq"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_xadyu"]
+radius = 27.0
+height = 104.0
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j88tq"]
+atlas = ExtResource("2_crnqq")
+region = Rect2(0, 0, 126, 113)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cchwj"]
+atlas = ExtResource("2_crnqq")
+region = Rect2(126, 0, 126, 113)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6ljjq"]
+atlas = ExtResource("2_crnqq")
+region = Rect2(252, 0, 126, 113)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_axl6x"]
+atlas = ExtResource("2_crnqq")
+region = Rect2(378, 0, 126, 113)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dxr5g"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j88tq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cchwj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6ljjq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_axl6x")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.0
+}]
+
+[node name="Node2D" type="Area2D" unique_id=1766761536]
+script = ExtResource("1_crnqq")
+offset_y = -120.0
+velocity_x = -300.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1972571280]
+position = Vector2(5, 13)
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_xadyu")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=916630180]
+position = Vector2(13, -5)
+sprite_frames = SubResource("SpriteFrames_dxr5g")
+autoplay = "default"
+frame_progress = 0.07697787
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

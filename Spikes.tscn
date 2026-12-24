@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://cjedgpq6e5eup"]
+
+[ext_resource type="Script" uid="uid://bcl45a35001tu" path="res://obstacle_rock.gd" id="1_gwck6"]
+[ext_resource type="Texture2D" uid="uid://b1ydamtb0bxly" path="res://Assets/tileset-1.png" id="2_8uvme"]
+
+[node name="Node2D" type="Area2D" unique_id=1635590745]
+position = Vector2(0, 6.0000005)
+scale = Vector2(1.815, 1.815)
+script = ExtResource("1_gwck6")
+offset_y = -28.9
+velocity_x = -300.0
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=2070748232]
+position = Vector2(0, 1.1019284)
+polygon = PackedVector2Array(-7.6083984, -12.459328, -14.608398, -2.4593277, -15.608398, -2.4593277, -15.608398, 13.540672, 15.391602, 13.540672, 15.391602, -4.4593277, 10.391602, -8.459328, 8.391602, -8.459328, 6.3916016, 0.5406723, 5.3916016, 0.5406723, 0.39160156, -7.4593277, 0.39160156, -9.459328, -7.6083984, -13.459328)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1821276616]
+position = Vector2(0, 0.5509642)
+texture = ExtResource("2_8uvme")
+region_enabled = true
+region_rect = Rect2(656.97046, 226.83263, 31.216797, 28.918655)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

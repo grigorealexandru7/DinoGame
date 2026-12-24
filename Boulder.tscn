@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://byq7mramdq4c5"]
+
+[ext_resource type="Texture2D" uid="uid://b1ydamtb0bxly" path="res://Assets/tileset-1.png" id="1_nfn2k"]
+[ext_resource type="Script" uid="uid://bcl45a35001tu" path="res://obstacle_rock.gd" id="1_qaun2"]
+[ext_resource type="Script" uid="uid://goj776jvjphv" path="res://rolling.gd" id="3_jpkmr"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xadyu"]
+radius = 30.0
+
+[node name="Node2D" type="Area2D" unique_id=1635590745]
+position = Vector2(0, -1)
+scale = Vector2(1.615, 1.615)
+script = ExtResource("1_qaun2")
+offset_y = -41.5
+velocity_x = -300.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1821276616]
+position = Vector2(0, -12)
+scale = Vector2(1.15, 1.15)
+texture = ExtResource("1_nfn2k")
+region_enabled = true
+region_rect = Rect2(641.3608, 304.35834, 62.45038, 63.971985)
+script = ExtResource("3_jpkmr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=560638100]
+position = Vector2(0, -12)
+scale = Vector2(1.15, 1.15)
+shape = SubResource("CircleShape2D_xadyu")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
