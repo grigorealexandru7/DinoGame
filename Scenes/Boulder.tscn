@@ -12,7 +12,7 @@ position = Vector2(0, -1)
 scale = Vector2(1.615, 1.615)
 script = ExtResource("1_qaun2")
 offset_y = -41.5
-velocity_x = -300.0
+velocity_x = -500.0
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1821276616]
 position = Vector2(0, -12)

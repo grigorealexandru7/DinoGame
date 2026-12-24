@@ -2051,6 +2051,7 @@ size = Vector2(299, 8)
 position = Vector2(0, -6)
 
 [node name="Sky" type="Parallax2D" parent="." unique_id=584868815]
+scroll_offset = Vector2(0, -74)
 repeat_size = Vector2(800, 647.89)
 autoscroll = Vector2(-30, 0)
 repeat_times = 3
@@ -2069,6 +2070,32 @@ repeat_times = 3
 position = Vector2(0, -4.55)
 scale = Vector2(1, 1.0766666)
 texture = ExtResource("2_m0djy")
+
+[node name="Trees" type="Parallax2D" parent="." unique_id=362328750]
+scroll_offset = Vector2(-779, -4)
+repeat_size = Vector2(1000, 0)
+autoscroll = Vector2(-300, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Trees" unique_id=1065321615]
+position = Vector2(-146.24997, 38.500015)
+scale = Vector2(2.3761065, 3.1562505)
+texture = ExtResource("1_yjg56")
+region_enabled = true
+region_rect = Rect2(624, 97, 113, 96)
+
+[node name="HOuses" type="Parallax2D" parent="." unique_id=1460091619]
+scroll_offset = Vector2(-779, -4)
+repeat_size = Vector2(1000, 0)
+autoscroll = Vector2(-300, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="HOuses" unique_id=686410502]
+position = Vector2(-503.29315, 27.960934)
+scale = Vector2(2.0037582, 2.4502182)
+texture = ExtResource("1_yjg56")
+region_enabled = true
+region_rect = Rect2(356, 0, 156, 129)
 
 [node name="DangerSpawner" type="Marker2D" parent="." unique_id=1817176756 node_paths=PackedStringArray("timer", "container")]
 position = Vector2(576, 164)
@@ -2121,7 +2148,21 @@ stream = ExtResource("9_da11b")
 [node name="Land" type="AudioStreamPlayer2D" parent="Player" unique_id=1811995927]
 stream = ExtResource("10_1jqhs")
 
+[node name="Trees2" type="Parallax2D" parent="." unique_id=1940378454]
+scroll_offset = Vector2(-452, -4)
+repeat_size = Vector2(1000, 0)
+autoscroll = Vector2(-300, 0)
+repeat_times = 5
+
+[node name="Sprite2D" type="Sprite2D" parent="Trees2" unique_id=1884084680]
+position = Vector2(-164.24997, 77.000015)
+scale = Vector2(2.0575225, 2.3541667)
+texture = ExtResource("1_yjg56")
+region_enabled = true
+region_rect = Rect2(624, 97, 113, 96)
+
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1899855184]
+position = Vector2(0, -46)
 
 [node name="Ground" type="Parallax2D" parent="." unique_id=1442626828]
 scroll_offset = Vector2(0, 162)
@@ -2154,6 +2195,7 @@ stream = ExtResource("9_8s3iw")
 autoplay = true
 
 [node name="Foreground" type="Parallax2D" parent="." unique_id=2034637801]
+scroll_offset = Vector2(0, -12)
 repeat_size = Vector2(700, 0)
 autoscroll = Vector2(-400, 0)
 repeat_times = 5
