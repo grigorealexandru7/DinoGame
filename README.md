@@ -10,3 +10,5 @@ Anyone can try the demo on itch.io:
 🎮 [Play Prehistoric on itch.io](https://alexgrigore.itch.io/prehistoric)
 
 Just press the **"Run Game"** button and give it a few seconds to load. Have fun!
+
+AI confession: I've used AI on the part of the code where the world stops moving when you die.
