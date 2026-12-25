@@ -4,6 +4,7 @@
 
 An endless runner made in **Godot**. It has the same concept as Google's offline dinosaur game, but with a much more beautiful prehistoric world!
 I made this game using **GDScript**, Godot's programming language. I started developing it during a workshop and continued working on it afterwards until I finished it.
+
 Anyone can try the demo on itch.io:
 
 🎮 [Play Prehistoric on itch.io](https://alexgrigore.itch.io/prehistoric)
